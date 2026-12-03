@@ -1,0 +1,26 @@
+ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
+
+Team name:    FloodLens
+Team code:    t02
+Members:
+  - Bartus Biborka, bartusbiborka
+  - Moreh Beata, beaeiou
+  - Buhai Iulia Georgiana, BuhaiIuliaGeorgiana
+  - Luidort Zsuzsa, luidort-zsuzsa
+  - Konya Timea, TimeaKTim 
+
+Apps repository:   https://github.com/bartusbiborka/floodlens-rospin-apps
+Infra repository:  https://github.com/bartusbiborka/floodlens-rospin-infra
+
+Live frontend:     https://rospin-ui-t02-dev-3ce0.agreeablewater-1765a808.austriaeast.azurecontainerapps.io
+Live backend:      https://rospin-api-t02-dev-3ce0.agreeablewater-1765a808.austriaeast.azurecontainerapps.io/docs
+
+Green runs:
+  terraform:  https://github.com/bartusbiborka/floodlens-rospin-infra/actions/runs/47185813682
+  backend:    https://github.com/bartusbiborka/floodlens-rospin-apps/actions/runs/47185350523
+  frontend:   https://github.com/bartusbiborka/floodlens-rospin-apps/actions/runs/47185365902
+
+What did your AI agent change? (one sentence)
+  It added a new region in the file floodlens-rospin-apps/backend/app/regions.py, continand:
+  "Region(id="timis-plain", name="Timis Plain (farmland)", land_cover="cropland",
+           bbox=(21.15, 45.70, 21.25, 45.78)),".
